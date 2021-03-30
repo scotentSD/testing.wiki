@@ -1,5 +1,5 @@
 # Welcome to the testing wiki!
-- [FAQ]
+- [[FAQ](FAQ_PAGE)]
 
 
 
